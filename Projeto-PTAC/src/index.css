@@ -1,3 +1,13 @@
 .profile{
   background-color: blue;
+  height: 400px;
+  width: 300px;
+  margin-left: 38%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.topics{
+  font-family: Arial, Helvetica, sans-serif;
 }
